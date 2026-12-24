@@ -1,0 +1,83 @@
+/*
+ * The look of Match Fund: a spring garden. Warm white sky, earth brown ink,
+ * leaf green for what grows and sunflower yellow for what the pool gives.
+ * The `--sidebar` names are the soil that every bed stands in.
+ *
+ * The app is light. The .dark set is the same garden at night, kept for
+ * later: nothing in the app turns it on.
+ */
+
+:root {
+  color-scheme: light;
+  --background: #fdf8ea;
+  --foreground: #36210f;
+  --card: #fffdf6;
+  --card-foreground: #36210f;
+  --popover: #fffdf6;
+  --popover-foreground: #36210f;
+  --primary: #2c6e1f;
+  --primary-foreground: #ffffff;
+  --secondary: #e6efcf;
+  --secondary-foreground: #36210f;
+  --muted: #f4ecd6;
+  --muted-foreground: #67513a;
+  --accent: #fbe08a;
+  --accent-foreground: #36210f;
+  --destructive: #a8320c;
+  --destructive-foreground: #ffffff;
+  --border: #dccfac;
+  --input: #8e7a58;
+  --ring: #2c6e1f;
+  --chart-1: #a86f00;
+  --chart-2: #4a8f2d;
+  --chart-3: #7a4a24;
+  --chart-4: #c2571a;
+  --chart-5: #2f7f86;
+  --sidebar: #43270f;
+  --sidebar-foreground: #fdf3d8;
+  --sidebar-primary: #f8c62b;
+  --sidebar-primary-foreground: #36210f;
+  --sidebar-accent: #5e3a1c;
+  --sidebar-accent-foreground: #fdf3d8;
+  --sidebar-border: #8a6238;
+  --sidebar-ring: #f8c62b;
+  --radius: 12px;
+  --shadow: 0 1px 0 rgba(54, 33, 15, 0.16);
+}
+
+.dark {
+  --background: #12190d;
+  --foreground: #f8f0d8;
+  --card: #1a2313;
+  --card-foreground: #f8f0d8;
+  --popover: #1a2313;
+  --popover-foreground: #f8f0d8;
+  --primary: #9bd06c;
+  --primary-foreground: #12190d;
+  --secondary: #26331b;
+  --secondary-foreground: #f8f0d8;
+  --muted: #1f2a17;
+  --muted-foreground: #c3bb9d;
+  --accent: #4d3d10;
+  --accent-foreground: #f8f0d8;
+  --destructive: #ff9a73;
+  --destructive-foreground: #2b1a0a;
+  --border: #37462a;
+  --input: #7f8c66;
+  --ring: #9bd06c;
+  --chart-1: #e0a81a;
+  --chart-2: #7cbf4c;
+  --chart-3: #c08a55;
+  --chart-4: #ec8a4d;
+  --chart-5: #6fc3c9;
+  --sidebar: #2e1a0b;
+  --sidebar-foreground: #fdf3d8;
+  --sidebar-primary: #f8c62b;
+  --sidebar-primary-foreground: #36210f;
+  --sidebar-accent: #472a13;
+  --sidebar-accent-foreground: #fdf3d8;
+  --sidebar-border: #8a6238;
+  --sidebar-ring: #f8c62b;
+  --radius: 12px;
+  --shadow: 0 1px 0 rgba(0, 0, 0, 0.5);
+}
